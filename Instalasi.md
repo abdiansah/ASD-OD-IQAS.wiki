@@ -30,4 +30,4 @@ Setelah Python 3 telah terpasang, saatnya untuk melakukan instalasi kode sumber.
     4. Jalankan file main.py dengan cara: python3 main.py
     5. Aplikasi siap digunakan
 
-Jika ada kendala saat proses instasi, silakan buka issue di Github[1](https://github.com/abdiansah/ASD-OD-IQAS/wiki/Instalasi/_edit#sdfootnote1sym) supaya bisa dibantu oleh pembuat atau pengguna lain.
+Jika ada kendala saat proses instasi, silakan buka issue di Github supaya bisa dibantu oleh pembuat atau pengguna lain.
